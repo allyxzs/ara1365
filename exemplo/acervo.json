@@ -1,0 +1,85 @@
+{
+  "capacity": 5,
+  "items": [
+    {
+      "name": "Estandarte de São João",
+      "festival": "Festa Junina",
+      "region": "Nordeste",
+      "year": 1978,
+      "type": "banner",
+      "condition": 6,
+      "significance": 9,
+      "rarity": 8
+    },
+    {
+      "name": "Máscara do Boi",
+      "festival": "Bumba Meu Boi",
+      "region": "Maranhão",
+      "year": 1985,
+      "type": "mask",
+      "condition": 5,
+      "significance": 10,
+      "rarity": 9
+    },
+    {
+      "name": "Fantasia de porta-bandeira",
+      "festival": "Carnaval",
+      "region": "Rio de Janeiro",
+      "year": 1999,
+      "type": "costume",
+      "condition": 7,
+      "significance": 8,
+      "rarity": 7
+    },
+    {
+      "name": "Coroa da Congada",
+      "festival": "Congada",
+      "region": "Minas Gerais",
+      "year": 1962,
+      "type": "regalia",
+      "condition": 5,
+      "significance": 9,
+      "rarity": 10
+    },
+    {
+      "name": "Bandeira do Divino",
+      "festival": "Festa do Divino",
+      "region": "Goiás",
+      "year": 1970,
+      "type": "banner",
+      "condition": 3,
+      "significance": 9,
+      "rarity": 8
+    },
+    {
+      "name": "Lanterna de papel junina",
+      "festival": "Festa Junina",
+      "region": "Nordeste",
+      "year": 2005,
+      "type": "lantern",
+      "condition": 8,
+      "significance": 5,
+      "rarity": 3
+    },
+    {
+      "name": "Tambor de Maracatu",
+      "festival": "Maracatu",
+      "region": "Pernambuco",
+      "year": 1988,
+      "type": "instrument",
+      "condition": 6,
+      "significance": 9,
+      "rarity": 8
+    },
+    {
+      "name": "Escudo da Cavalhada",
+      "festival": "Cavalhada",
+      "region": "Goiás",
+      "year": 1994,
+      "type": "regalia",
+      "condition": 7,
+      "significance": 7,
+      "rarity": 6
+    }
+  ]
+}
